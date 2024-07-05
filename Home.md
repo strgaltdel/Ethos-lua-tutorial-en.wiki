@@ -75,9 +75,12 @@ This is where Lua steps in and allows the user to implement their individual nee
 Additionally, they can share their "project" with the community (e.g., via GitHub).
 
 Is that too abstract? Examples might include:
-    • Displaying more than one telemetry value in larger fonts with freely selectable color options
-    • Announcements whose logic goes beyond what is possible with LSWs
-    • Individual design of the transmitter's homepage, etc.
+
+    - Displaying more than one telemetry value in larger fonts with freely selectable color options
+
+    - Announcements whose logic goes beyond what is possible with LSWs
+
+    - Individual design of the transmitter's homepage, etc.
 
 Otherwise, Lua scripts are also often used by accessory providers to configure their hardware or, as in functional model building, to extend functionalities via the touchscreen.
 <br/><br/>
