@@ -58,6 +58,8 @@ Am Ende sollte jeder Teilnehmer in der Lage sein, sich autodidaktisch weiter auf
 
 # **Typical use cases**
 <br/>
+![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
+<br/><br/>
 
 Why should you even bother with Lua for an Ethos transmitter?
 
@@ -65,8 +67,6 @@ When you look at the Ethos GitHub pages and the issues, there are many individua
 
 Very often, such a requirement fits a very limited user base and could even have negative side effects for other users. Even if the desired function/extension were implemented optionally, additional fields for possible parameterization or activation would have to be maintained in various Ethos menus.
 
-![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
-<br/><br/>
 
 
 Furthermore, every additional implementation consumes memory, costs CPU resources, increases maintenance effort, and ties up developer resources. So if an extension/idea only serves a small user base but imposes restrictions on the general user base, one should consider whether alternative implementations might be a better solution.
