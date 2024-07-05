@@ -1,12 +1,11 @@
  ***Ethos-lua Tutorial***
 
-**** preliminary  TEST ONLY  ****
+****preliminary  TEST ONLY****
 
 <br/><br/><br/>
 
 
-
-# **Objective of the Tutorial **
+# Objective of the Tutorial 
 <br/>
 
 (Small note: If you don't want to read introductory chit-chat, please skip directly to “Ethos-Lua Basics”)
@@ -26,7 +25,7 @@ However, links will branch off to Lua beginner courses and reference pages.
 <br/><br/>
 
 
-# **Structure of this Documentation **
+# Structure of this Documentation
 <br/>
 
 The guide follows a “Top-Down” approach.
@@ -56,7 +55,7 @@ Am Ende sollte jeder Teilnehmer in der Lage sein, sich autodidaktisch weiter auf
 
 
 
-# **Typical use cases**
+# Typical use cases
 <br/>
 ![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
 <br/><br/>
