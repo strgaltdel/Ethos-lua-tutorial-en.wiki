@@ -73,8 +73,8 @@ Is that too abstract? Examples might include:
 
   - Individual design of the transmitter's homepage, etc.
 
-<br/>
-![Ethos-lua-tutorial ](https://github.com/strgaltdel/lua-tutorial-en/blob/main/doc/bmp/01%20intro/sample.png)
+<br/><br/>
+![lua-tutorial-en ](https://github.com/strgaltdel/lua-tutorial-en/blob/main/doc/bmp/01%20intro/sample.png)
 <br/><br/>
 
 Otherwise, Lua scripts are also often used by accessory providers to configure their hardware or, as in functional model building, to extend functionalities via the touchscreen.
