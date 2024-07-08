@@ -44,21 +44,13 @@ It aims to impart more detailed understanding from simple requirements to more c
 
 In the end, each participant should be able to continue self-educating according to their individual needs.
 
-Einzelne Kapitel bündeln die Themengebiete
-
-Es soll von einfachen Anforderungen hin zu komplexeren Aufgaben immer mehr Detail-Verständnis übermittelt werden
-
-Am Ende sollte jeder Teilnehmer in der Lage sein, sich autodidaktisch weiter auf seine individuellen Bedürfnisse hin Fortzubilden  
-
 <br/><br/>
 
 
 
 
 # Typical use cases
-<br/>
-![Ethos-lua-tutorial ](https://github.com/strgaltdel/Ethos-lua-tutorial/blob/main/doc/bmp/00%20main/sample.png)
-<br/><br/>
+
 
 Why should you even bother with Lua for an Ethos transmitter?
 
@@ -80,6 +72,10 @@ Is that too abstract? Examples might include:
   - Announcements whose logic goes beyond what is possible with LSWs
 
   - Individual design of the transmitter's homepage, etc.
+
+<br/>
+![Ethos-lua-tutorial ](https://github.com/strgaltdel/lua-tutorial-en/blob/main/doc/bmp/01%20intro/sample.png)
+<br/><br/>
 
 Otherwise, Lua scripts are also often used by accessory providers to configure their hardware or, as in functional model building, to extend functionalities via the touchscreen.
 <br/><br/>
