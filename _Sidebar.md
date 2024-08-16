@@ -5,7 +5,7 @@
   + ### [files & folder](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.1-lua-files-and-folder)
   + ### [script types](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.2-script-types)
   + ### [register scripts](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.3-register-scripts)
-  + ### [handler](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.4-handlers)
+  + ### [handler](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.4-handler)
   + ### [Boot‐Process](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.5-Boot%E2%80%90Process)
   + ### [dev environment](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.6-dev-environment)
   + ### [Further Info-Sources](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.7-Further-Information-Sources)
