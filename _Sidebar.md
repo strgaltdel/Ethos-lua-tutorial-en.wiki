@@ -8,4 +8,4 @@
   + ### [handler](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.4-handlers)
   + ### [Boot‐Process](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.5-Boot%E2%80%90Process)
   + ### [dev environment](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.6-dev-environment)
-  + ### [Further Information Sources](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.7-Further-Information-Sources]
+  + ### [Further Info-Sources](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.7-Further-Information-Sources]
