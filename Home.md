@@ -13,7 +13,7 @@ A small note: if you don't want to read the introductory blurb, please skip dire
 This tutorial conveys the basic knowledge of Lua programming under Ethos. 
 
 After completing the tutorial, the user should be able to independently program smaller Lua programs. 
-A basic requirement is familiarity with PC technology and fundamental programming knowledge. It is not necessarily required to have prior experience in programming with Lua.
+A basic requirement is familiarity with PC technology and fundamental programming knowledge. It is not required to have prior experience in programming with Lua.
 
 Even "Basic" as a programming language would already have imparted the necessary background knowledge. 
 This is the first version of the tutorial, which will be refined and expanded gradually over time.
