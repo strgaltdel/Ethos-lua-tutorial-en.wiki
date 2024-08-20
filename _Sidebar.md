@@ -2,7 +2,7 @@
  
 --- 
 # [basics](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.0-Ethos-lua--‐--basic-knowledge)
-  + ### [lua files & folders](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.1-lua-files-and-folder)
+  + ### [lua files & folders](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.1-lua-files-and-folders)
   + ### [script types](https://github.com/strgaltdel/lua-tutorial-en/wiki/1.2-script-types)
   + ### [script registration](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.3-Script-registration)
   + ### [handlers](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.4-handlers)
