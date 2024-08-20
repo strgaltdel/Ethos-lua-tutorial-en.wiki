@@ -1,7 +1,5 @@
  ***Ethos-lua Tutorial***
 
-****preliminary  TEST ONLY****
-
 <br/><br/><br/>
 
 
