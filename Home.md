@@ -84,5 +84,15 @@ Otherwise, Lua scripts are also often used by accessory providers to configure t
 <br/><br/>
 
 
+# Discussion
+
+Throughout the tutorial, questions will surely arise that are be answered immediately. Often, a question also serves as the starting point for a brief exchange of experiences or a discussion with other interested parties.
+
+Therefore, I kindly ask you to post questions and suggestions in the relevant forums and threads.
+
+For example, here on rcg:
+
+[RCG Ethos Lua](https://www.rcgroups.com/forums/showthread.php?4018791-FrSky-ETHOS-Lua-Script-Programming)
+
 
 
