@@ -9,3 +9,7 @@
   + ### [Boot‐Process](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.5-Boot%E2%80%90Process)
   + ### [dev environment](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.6-dev-environment)
   + ### [Further Info-Sources](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.7-Further-Information-Sources)
+ 
+--- 
+# [my 1st lua widget](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.0--The-First-Self%E2%80%90Coded-Widget)
+  + ### [Level 1](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.7-Further-Information-Sources)
