@@ -12,4 +12,4 @@
  
 --- 
 # [my 1st lua widget](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.0--The-First-Self%E2%80%90Coded-Widget)
-  + ### [Level 1](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/1.7-Further-Information-Sources)
+  + ### [Level 1: display some text](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.1-Level-I-:-Your-Very-First-Widget)
