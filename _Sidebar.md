@@ -13,3 +13,5 @@
 --- 
 # [my 1st lua widget](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.0--The-First-Self%E2%80%90Coded-Widget)
   + ### [Level 1: display some text](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.1-Level-I-:-Your-Very-First-Widget)
+  + ### [Level 2: show some telemetry](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.1-Level-I-:-Your-Very-First-Widget)
+  + ### [Level 3: bitmaps and some more](https://github.com/strgaltdel/Ethos-lua-tutorial-en/wiki/2.1-Level-I-:-Your-Very-First-Widget)
